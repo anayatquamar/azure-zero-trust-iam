@@ -1,0 +1,8 @@
+{
+  "displayName": "ZT-01-Require-MFA-All-Admins",
+  "state": "enabledForReportingButNotEnforced",
+  "grantControls": {
+    "operator": "AND",
+    "builtInControls": ["mfa", "compliantDevice"]
+  }
+}
